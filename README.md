@@ -2,7 +2,7 @@
 
 Forecasting India's daily solar generation with **ARIMA**, **SARIMA** and **LSTM**, compared fairly on one chronological test period, with an interactive **Streamlit** dashboard.
 
-**Live app:** _add your Streamlit link here after deploying_
+**Live app:** https://solar-power-forecasting-india.streamlit.app/
 
 ## What this project does
 
