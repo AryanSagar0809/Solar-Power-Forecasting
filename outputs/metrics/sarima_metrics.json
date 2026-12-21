@@ -1,0 +1,34 @@
+{
+  "order": [
+    0,
+    1,
+    1
+  ],
+  "seasonal_order": [
+    1,
+    1,
+    0,
+    12
+  ],
+  "n_train_val_months": 53,
+  "one_step": {
+    "MAE": 17.207,
+    "RMSE": 19.415,
+    "MAPE_%": 7.141
+  },
+  "multi_step_from_Dec2021": {
+    "MAE": 34.785,
+    "RMSE": 37.921,
+    "MAPE_%": 13.915
+  },
+  "naive_last_month": {
+    "MAE": 19.233,
+    "RMSE": 25.556,
+    "MAPE_%": 8.374
+  },
+  "seasonal_naive": {
+    "MAE": 63.063,
+    "RMSE": 64.234,
+    "MAPE_%": 25.803
+  }
+}

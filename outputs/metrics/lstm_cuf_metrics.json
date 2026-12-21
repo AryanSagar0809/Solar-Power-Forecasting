@@ -1,0 +1,30 @@
+{
+  "target": "CUF (converted to MU/day)",
+  "lookback": 30,
+  "epochs_run": 76,
+  "one_step": {
+    "MAE": 12.105,
+    "RMSE": 15.333,
+    "MAPE": 5.04
+  },
+  "naive_yesterday": {
+    "MAE": 11.646,
+    "RMSE": 15.855,
+    "MAPE": 4.925
+  },
+  "horizon_7d": {
+    "MAE": 18.169,
+    "RMSE": 21.889,
+    "MAPE": 7.412
+  },
+  "horizon_15d": {
+    "MAE": 21.884,
+    "RMSE": 25.83,
+    "MAPE": 8.861
+  },
+  "horizon_30d": {
+    "MAE": 26.07,
+    "RMSE": 30.419,
+    "MAPE": 10.49
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "lookback": 30,
+  "epochs_run": 100,
+  "one_step": {
+    "MAE": 12.928,
+    "RMSE": 16.353,
+    "MAPE": 5.332
+  },
+  "naive_yesterday": {
+    "MAE": 11.646,
+    "RMSE": 15.855,
+    "MAPE": 4.925
+  },
+  "horizon_7d": {
+    "MAE": 21.098,
+    "RMSE": 25.472,
+    "MAPE": 8.45
+  },
+  "horizon_15d": {
+    "MAE": 28.331,
+    "RMSE": 33.509,
+    "MAPE": 11.23
+  },
+  "horizon_30d": {
+    "MAE": 38.823,
+    "RMSE": 45.035,
+    "MAPE": 15.307
+  }
+}

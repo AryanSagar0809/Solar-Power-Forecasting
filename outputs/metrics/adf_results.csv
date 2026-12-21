@@ -1,0 +1,9 @@
+series,ADF_stat,p_value,lags_used,n_obs,stationary(p<0.05)
+Total (raw),-0.818,0.8138,23,1894,False
+Total diff d=1,-12.594,0.0,22,1894,True
+Total diff d=2,-16.068,0.0,26,1889,True
+Total seasonal D=7,-10.454,0.0,26,1884,True
+Total seasonal D=365,-3.449,0.0094,23,1529,True
+CUF (raw),-4.466,0.0002,10,1907,True
+CUF diff d=1,-19.498,0.0,9,1907,True
+CUF seasonal D=365,-3.857,0.0024,23,1529,True

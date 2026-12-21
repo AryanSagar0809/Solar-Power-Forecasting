@@ -1,0 +1,7 @@
+# Full local environment: running the src/ scripts and training the LSTM
+-r requirements.txt
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+joblib
